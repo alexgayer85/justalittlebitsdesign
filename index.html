@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Just A Little Bits Design — original artwork and creative pieces." />
+  <title>Just A Little Bits Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Just A Little Bits Design home">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">
+          <span class="logo-name">Just A Little Bits</span>
+          <span class="logo-sub">Design</span>
+        </span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary">
+        <a href="#gallery">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Original artwork</p>
+        <h1>Little bits of creativity, made with care.</h1>
+        <p class="hero-lead">
+          Welcome to Just A Little Bits Design — a home for drawings, designs,
+          and creative experiments.
+        </p>
+        <a class="btn" href="#gallery">View the gallery</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery-section">
+      <div class="wrap">
+        <header class="section-header">
+          <h2>Gallery</h2>
+          <p>Placeholder pieces for now — real artwork will live here soon.</p>
+        </header>
+
+        <div class="gallery-filters" role="group" aria-label="Filter gallery">
+          <button type="button" class="filter is-active" data-filter="all">All</button>
+          <button type="button" class="filter" data-filter="drawing">Drawing</button>
+          <button type="button" class="filter" data-filter="design">Design</button>
+          <button type="button" class="filter" data-filter="color">Color</button>
+        </div>
+
+        <ul class="gallery-grid" id="gallery-grid">
+          <!-- Filled by js/gallery.js from the pieces list -->
+        </ul>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="wrap about-grid">
+        <div class="about-copy">
+          <header class="section-header">
+            <h2>About</h2>
+          </header>
+          <p>
+            Just A Little Bits Design is a small studio for original artwork —
+            sketches, colorful pieces, and design ideas that grow over time.
+          </p>
+          <p>
+            This site is a living portfolio. New work will appear in the gallery
+            as it’s ready. Thanks for visiting!
+          </p>
+          <!-- Tip: edit this section with her name, age band, or artist statement. -->
+        </div>
+        <aside class="about-card" aria-label="Studio notes">
+          <h3>Studio notes</h3>
+          <ul>
+            <li>Mediums: pencil, marker, digital, mixed</li>
+            <li>Themes: nature, characters, pattern, color</li>
+            <li>Based: making art one little bit at a time</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="wrap contact-inner">
+        <header class="section-header">
+          <h2>Contact</h2>
+          <p>Questions about a piece or a commission? Say hello.</p>
+        </header>
+        <!-- Replace the email below when you have a preferred address -->
+        <a class="btn btn-soft" href="mailto:hello@justalittlebitsdesign.com">
+          hello@justalittlebitsdesign.com
+        </a>
+        <p class="contact-note">
+          Prefer socials later? We can add Instagram or other links here.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> Just A Little Bits Design</p>
+      <p class="footer-muted">Made with care · Hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox-close" aria-label="Close">&times;</button>
+    <button type="button" class="lightbox-prev" aria-label="Previous">‹</button>
+    <figure class="lightbox-figure">
+      <div class="lightbox-media" id="lightbox-media"></div>
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" class="lightbox-next" aria-label="Next">›</button>
+  </div>
+
+  <script src="js/gallery.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
